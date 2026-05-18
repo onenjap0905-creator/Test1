@@ -1,5 +1,5 @@
 const contactButton = document.getElementById("contactButton");
 
 contactButton?.addEventListener("click", () => {
-  alert("お問い合わせありがとうございます！InstagramのDMからご連絡ください。");
+  alert("ありがとうございます！お仕事のご相談はInstagramのDMからお気軽にご連絡ください。");
 });
