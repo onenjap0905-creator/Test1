@@ -1,0 +1,93 @@
+:root {
+  --bg: #f3f7fb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --sub: #4b5563;
+  --accent: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 16px;
+  display: grid;
+  gap: 12px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.label {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--sub);
+}
+
+h1 {
+  margin: 6px 0;
+  font-size: 28px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 18px;
+  color: var(--sub);
+}
+
+h3 {
+  margin-top: 0;
+}
+
+p {
+  line-height: 1.7;
+}
+
+.links a,
+button {
+  display: block;
+  width: 100%;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  margin-top: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.links a {
+  background: #111827;
+  color: #fff;
+}
+
+button {
+  background: var(--accent);
+  color: #fff;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding: 24px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+}
