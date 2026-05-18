@@ -1,12 +1,13 @@
 :root {
-  --bg: #050505;
-  --bg-soft: #101010;
-  --card: #121212;
-  --text: #f5f5f5;
-  --sub: #c4c4c4;
-  --gold: #d4af37;
-  --gold-soft: #f0df9a;
-  --line: #2b2b2b;
+  --bg: #2d1b55;
+  --bg-soft: #3a216c;
+  --card: #3f2576;
+  --text: #fff8ff;
+  --sub: #e6d9ff;
+  --thai-gold: #f4c542;
+  --thai-gold-soft: #ffe8a3;
+  --thai-pink: #b03a9f;
+  --line: #6f4ba3;
 }
 
 * {
@@ -16,7 +17,7 @@
 body {
   margin: 0;
   font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
-  background: radial-gradient(circle at 15% 10%, #222 0%, var(--bg) 45%);
+  background: radial-gradient(circle at 15% 10%, #6c3bb1 0%, var(--bg) 42%, #211038 100%);
   color: var(--text);
   min-height: 100vh;
 }
@@ -30,11 +31,11 @@ body {
 }
 
 .card {
-  background: linear-gradient(160deg, #161616 0%, #0d0d0d 100%);
+  background: linear-gradient(160deg, #4b2b87 0%, #311b5b 100%);
   border: 1px solid var(--line);
   border-radius: 16px;
   padding: 18px;
-  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 14px 30px rgba(19, 5, 38, 0.42);
 }
 
 .hero {
@@ -47,7 +48,9 @@ body {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(120deg, rgba(212, 175, 55, 0.28), transparent 45%);
+  background:
+    linear-gradient(120deg, rgba(244, 197, 66, 0.32), transparent 42%),
+    linear-gradient(300deg, rgba(176, 58, 159, 0.2), transparent 55%);
   pointer-events: none;
 }
 
@@ -55,7 +58,7 @@ body {
   margin: 0;
   font-size: 12px;
   letter-spacing: 0.12em;
-  color: var(--gold-soft);
+  color: var(--thai-gold-soft);
   font-weight: 700;
 }
 
@@ -76,7 +79,7 @@ h2 {
 h3 {
   margin-top: 0;
   margin-bottom: 10px;
-  color: var(--gold-soft);
+  color: var(--thai-gold-soft);
 }
 
 p {
@@ -86,7 +89,7 @@ p {
 
 .hero-text {
   margin-top: 16px;
-  color: #ececec;
+  color: #f7ecff;
 }
 
 .hero-actions {
@@ -116,29 +119,29 @@ button:hover {
 }
 
 .youtube {
-  background: linear-gradient(120deg, #f7e6a5 0%, var(--gold) 100%);
-  color: #1a1a1a;
-  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.35);
+  background: linear-gradient(120deg, #ffe8a3 0%, var(--thai-gold) 100%);
+  color: #2f1d4b;
+  box-shadow: 0 8px 20px rgba(244, 197, 66, 0.35);
 }
 
 .instagram {
-  background: transparent;
-  border: 1px solid var(--gold);
-  color: var(--gold-soft);
+  background: linear-gradient(120deg, rgba(176, 58, 159, 0.25), rgba(96, 42, 152, 0.15));
+  border: 1px solid var(--thai-gold);
+  color: var(--thai-gold-soft);
 }
 
 .profile p,
 .support-text {
-  color: #ececec;
+  color: #f4ebff;
 }
 
 .links {
-  border-color: #6f5a1d;
+  border-color: #9b6ec8;
 }
 
 button {
-  border: 1px solid #404040;
-  background: var(--bg-soft);
+  border: 1px solid #9c78ca;
+  background: linear-gradient(140deg, #5b3499 0%, #432474 100%);
   color: #fff;
 }
 
